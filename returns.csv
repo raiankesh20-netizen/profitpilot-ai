@@ -1,0 +1,4 @@
+date,sku,return_qty,return_reason
+2026-05-01,SKU001,2,Size issue
+2026-05-01,SKU002,6,Damage
+2026-05-01,SKU003,3,Wrong expectation

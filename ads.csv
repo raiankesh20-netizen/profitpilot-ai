@@ -1,0 +1,4 @@
+date,campaign_name,sku,impressions,clicks,spend,ad_sales,orders
+2026-05-01,Campaign1,SKU001,10000,300,15000,50000,20
+2026-05-01,Campaign2,SKU002,8000,200,20000,30000,10
+2026-05-01,Campaign3,SKU003,12000,400,10000,60000,30
